@@ -2038,3 +2038,7 @@ body { overflow-x: clip; }
    145 para 80px, e o respiro depois da frase de abertura de 72 para 37px).
    A medida estava certa e o resultado, errado: o respiro maior é o que
    deixa a abertura clean. Espaço em branco aqui é composição, não sobra. */
+
+/* 28/11 (Amanda): data numa linha e local (ou organização) noutra, em todo o portfólio */
+.meta__d, .meta__l { display: block; }
+.casehead__brk { flex-basis: 100%; height: 0; }
