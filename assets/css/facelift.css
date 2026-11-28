@@ -62,7 +62,7 @@
 
 /* Botões
    A · padrão: link com traço embaixo (preto 2px na ação principal, cinza 1px na secundária)
-   B · só nas saídas logo abaixo do hero: retângulo de raio 2px, preenchido na principal e com contorno na secundária */
+   Saídas logo abaixo do hero: o mesmo link, um pouco maior e sem negrito, para acompanhar o título */
 .btn, .closing__cta {
   display: inline-flex; align-items: center; gap: .45rem;
   min-height: var(--tap); padding: .35rem 0;
@@ -78,15 +78,14 @@
 .btn:hover::after, .btn:focus-visible::after, .closing__cta:hover::after { transform: translateX(3px); }
 .hero__cta { gap: .75rem 2.25rem; align-items: center; }
 
-.hero .hero__cta { gap: .625rem; }
+.hero .hero__cta { gap: 2rem; margin-top: .25rem; }
 .hero .btn {
-  min-height: 48px; padding: 0 1.25rem; gap: .6rem;
-  border: 1px solid var(--text); border-radius: var(--r-xs);
-  font-size: 1rem; font-weight: 600; letter-spacing: -.01em;
-  transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+  padding: .2rem 0; gap: .4rem; min-height: var(--tap);
+  border-bottom: 2px solid var(--text);
+  font-size: clamp(1.125rem, 1.05rem + .35vw, 1.3125rem); font-weight: 400; letter-spacing: -.035em;
 }
-.hero .btn--primary { background: var(--text); color: var(--surface); }
-.hero .btn:hover, .hero .btn:focus-visible { color: var(--surface); background: var(--accent); border-color: var(--accent); }
+.hero .btn:not(.btn--primary) { border-bottom: 1px solid var(--border-strong); }
+.hero .btn::after { font-size: .9em; }
 
 /* ---------- Rótulos de seção, sem ⋮ ---------- */
 .eyebrow { font-size: var(--t-lead); font-weight: 600; letter-spacing: -.02em; }
@@ -215,3 +214,18 @@
 
 /* menu: régua contínua sob o nome e os links, sem o vão entre eles */
 @media (min-width: 48em) { .nav__inner { gap: 0; } }
+
+/* Skills: cartões compactos, ícone e nome na mesma linha */
+.tiles { display: flex; flex-wrap: wrap; gap: .5rem; }
+.tile {
+  flex-direction: row; justify-content: flex-start; gap: .55rem;
+  min-height: 48px; padding: .6rem 1rem; text-align: left; white-space: nowrap;
+  font-size: var(--t-meta); font-weight: 600;
+}
+.tile br { display: none; }
+.tile .icon { width: 1.125rem; height: 1.125rem; flex: none; }
+@media (min-width: 62em) { .tiles { display: flex; } }
+@media (max-width: 47.9375em) {
+  .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile { white-space: normal; }
+}
