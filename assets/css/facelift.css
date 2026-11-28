@@ -93,26 +93,17 @@
 .mod__h { align-items: center; border-bottom-color: var(--rule); }
 .mod__h .eyebrow { margin-right: auto; }
 
-/* ---------- Read no cabeçalho, nunca por cima dos cartões ---------- */
-.rail-toggle.rail-toggle--head {
-  position: static; transform: none; order: 3;
-  min-height: 32px; padding: .3rem .8rem;
-  background: var(--surface); border: var(--hair) solid var(--border-strong);
-  box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none;
-  color: var(--text); font-weight: 600; font-size: .8125rem;
-}
-.rail-toggle.rail-toggle--head:hover,
-.rail-toggle.rail-toggle--head:focus-visible { background: var(--text); color: var(--surface); border-color: var(--text); }
-.rail-toggle.rail-toggle--head:active { transform: scale(.97); }
-.mod__c { order: 2; }
-.ncard { padding-bottom: 1.125rem; }
+/* ---------- Read flutuante na base da trilha (como no original) ----------
+   Os cartões reservam a faixa de baixo para o botão nunca cobrir texto. */
+.ncard { padding-bottom: 2.6rem; }
+.rail .quote { padding-bottom: 2.9rem; }
 
 /* ---------- Cartões: borda suave, raio 8, sombra só no cursor ---------- */
 .ncard, .rail .pcard, .tile, .rail .quote, .closing__media {
   border-color: var(--border);
   border-radius: var(--r-card);
 }
-.ncard { padding: 1.25rem; gap: .45rem; transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
+.ncard { padding: 1.25rem 1.25rem 2.6rem; gap: .45rem; transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease); }
 .ncard__media { border-radius: var(--r-media); overflow: hidden; }
 .ncard__t { font-size: clamp(1.1875rem, 1.05rem + .6vw, 1.375rem); }
 .ncard__tag a { color: var(--accent); }
