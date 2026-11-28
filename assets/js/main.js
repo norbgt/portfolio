@@ -310,7 +310,10 @@
       rail.parentNode.insertBefore(wrap, rail);
       wrap.appendChild(rail);
     }
-    wrap.appendChild(btn);
+    /* facelift: o Read sai de cima dos cartões e vai para o cabeçalho do módulo */
+    var head = mod && mod.querySelector('.mod__h');
+    if (head) { btn.classList.add('rail-toggle--head'); head.appendChild(btn); }
+    else wrap.appendChild(btn);
   });
 })();
 

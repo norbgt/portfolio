@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Design system — Amanda Noronha</title>
+<meta content="The design system behind Amanda Noronha’s portfolio: color, type, shape and components." name="description"/>
+<meta content="#ffffff" name="theme-color"/>
+<meta content="Cases — Amanda Noronha" property="og:title"/>
+<meta content="+10 years designing solutions in cross-functional environments." property="og:description"/>
+<meta content="website" property="og:type"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="favicon.svg" rel="apple-touch-icon"/>
+<meta content="Amanda Noronha" name="author"/>
+<meta content="https://norbgt.github.io/portfolio/og-image.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="https://norbgt.github.io/portfolio/design-system.html" rel="canonical"/>
+<meta content="https://norbgt.github.io/portfolio/cases.html" property="og:url"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Condensed:wght@600&amp;family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/styles.css?v=6d740fa2" rel="stylesheet"/><link href="assets/css/facelift.css?v=1a72bc38" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+<div class="shell nav__inner">
+<a class="nav__brand" href="index.html">Amanda Noronha</a>
+<button aria-controls="nav-links" aria-expanded="false" class="nav__toggle" type="button">
+<span aria-hidden="true" class="bars"></span><span class="visually-hidden">Menu</span>
+</button>
+<nav aria-label="Main" class="nav__links" id="nav-links">
+<a class="nav__link" href="index.html">Home</a>
+<a class="nav__link" href="cases.html">Cases</a>
+<a class="nav__link" href="https://www.linkedin.com/in/amanda-noronha/" rel="noopener" target="_blank">LinkedIn
+        <svg aria-hidden="true" class="icon" focusable="false" viewbox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z" fill="currentColor"></path></svg>
+</a>
+</nav>
+</div>
+</header>
+<main class="page" id="main">
+<section class="shell hero hero--fl">
+<p class="hero__kicker">Design system</p>
+<h1 class="hero__title">The pieces this portfolio is built from</h1>
+<p class="hero__sub">One neutral ramp, one accent, two typefaces and a handful of components. Every page uses only what is on this page.</p>
+</section>
+<div class="stack ds">
+
+<section aria-labelledby="ds-color" class="shell mod">
+<div class="mod__h"><h2 class="eyebrow" id="ds-color">Color</h2></div>
+<p class="ds__note">Neutral ramp, slightly warm to sit with the desaturated photography. Components never use a ramp step directly: they use the semantic names below.</p>
+<ul class="ds-ramp">
+<li style="--sw:var(--g-0)"><b>g-0</b><small>#FFFFFF</small></li>
+<li style="--sw:var(--g-50)"><b>g-50</b><small>#F7F7F5</small></li>
+<li style="--sw:var(--g-100)"><b>g-100</b><small>#F0F0ED</small></li>
+<li style="--sw:var(--g-200)"><b>g-200</b><small>#E4E4E0</small></li>
+<li style="--sw:var(--g-300)"><b>g-300</b><small>#D0D0CB</small></li>
+<li style="--sw:var(--g-400)"><b>g-400</b><small>#A6A6A0</small></li>
+<li class="dk" style="--sw:var(--g-500)"><b>g-500</b><small>#77776F</small></li>
+<li class="dk" style="--sw:var(--g-600)"><b>g-600</b><small>#58584F</small></li>
+<li class="dk" style="--sw:var(--g-700)"><b>g-700</b><small>#3B3B35</small></li>
+<li class="dk" style="--sw:var(--g-900)"><b>g-900</b><small>#151513</small></li>
+<li class="dk" style="--sw:var(--blue-600)"><b>blue-600</b><small>#2200FF</small></li>
+</ul>
+<table class="ds-tok">
+<thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead>
+<tbody>
+<tr><td><i style="--sw:var(--text)"></i>--text</td><td>g-900</td><td>Titles and body copy</td></tr>
+<tr><td><i style="--sw:var(--text-2)"></i>--text-2</td><td>g-600</td><td>Supporting copy, dates, places</td></tr>
+<tr><td><i style="--sw:var(--text-3)"></i>--text-3</td><td>g-500</td><td>Footer and fine print</td></tr>
+<tr><td><i style="--sw:var(--border)"></i>--border</td><td>g-200</td><td>Card and list borders</td></tr>
+<tr><td><i style="--sw:var(--border-strong)"></i>--border-strong</td><td>g-400</td><td>Hover, secondary buttons</td></tr>
+<tr><td><i style="--sw:var(--rule)"></i>--rule</td><td>g-900</td><td>Section rules under titles</td></tr>
+<tr><td><i style="--sw:var(--surface-2)"></i>--surface-2</td><td>g-50</td><td>Hover rows</td></tr>
+<tr><td><i style="--sw:var(--surface-3)"></i>--surface-3</td><td>g-100</td><td>Image frames, avatars</td></tr>
+<tr><td><i style="--sw:var(--accent)"></i>--accent</td><td>blue-600</td><td>Links, tags, focus</td></tr>
+</tbody></table>
+</section>
+
+<section aria-labelledby="ds-type" class="shell mod">
+<div class="mod__h"><h2 class="eyebrow" id="ds-type">Typography</h2></div>
+<p class="ds__note">Two families. Instrument Sans carries everything; Encode Sans Semi Condensed is reserved for card and list titles.</p>
+<ul class="ds-type">
+<li><small>Display · Instrument Sans 400 · 36–72px</small><span class="hero__title" style="font-size:clamp(2rem,1.4rem + 2.6vw,3.5rem)">Complex systems, simple solutions</span></li>
+<li><small>Lead · Instrument Sans 400 · 17–20px</small><span style="font-size:var(--t-lead);letter-spacing:-.02em">Design Manager at Arco Educação.</span></li>
+<li><small>Card title · Encode Sans Semi Condensed 600 · 19–22px</small><span class="ncard__t">Design Manager</span></li>
+<li><small>Body · Instrument Sans 400 · 16px</small><span>I lead the design team responsible for the CMS front.</span></li>
+<li><small>Meta · Instrument Sans 400 · 14px</small><span class="ncard__m">2026 – Present · Sao Paulo, SP, Brazil</span></li>
+</ul>
+</section>
+
+<section aria-labelledby="ds-shape" class="shell mod">
+<div class="mod__h"><h2 class="eyebrow" id="ds-shape">Shape &amp; spacing</h2></div>
+<ul class="ds-shape">
+<li><span style="border-radius:var(--r-media)"></span><b>--r-media</b><small>4px · images</small></li>
+<li><span style="border-radius:var(--r-card)"></span><b>--r-card</b><small>8px · cards, tiles</small></li>
+<li><span style="border-radius:999px"></span><b>--r-pill</b><small>999px · buttons, pills</small></li>
+<li><span style="box-shadow:var(--shadow-hover);border-radius:var(--r-card)"></span><b>--shadow-hover</b><small>only on pointer hover</small></li>
+</ul>
+</section>
+
+<section aria-labelledby="ds-comp" class="shell mod">
+<div class="mod__h"><h2 class="eyebrow" id="ds-comp">Components</h2></div>
+<div class="ds-grid">
+<div class="ds-cell"><small>Buttons · default (underlined link)</small><div class="hero__cta"><a class="btn btn--primary" href="cases.html">Primary</a><a class="btn" href="cases.html">Secondary</a></div></div>
+<div class="ds-cell hero"><small>Buttons · hero exits only</small><div class="hero__cta"><a class="btn btn--primary" href="cases.html">Primary</a><a class="btn" href="cases.html">Secondary</a></div></div>
+<div class="ds-cell"><small>Status tags</small><div class="ds-row"><span class="tag">In progress</span><span class="tag tag--done">Concluded</span><span class="tag tag--off">Discontinued</span></div></div>
+<div class="ds-cell"><small>Pills</small><ul class="pills"><li class="pill">Google</li><li class="pill">Santander</li><li class="pill">Stone</li></ul></div>
+<div class="ds-cell"><small>Tile</small><ul class="tiles" style="grid-template-columns:repeat(2,minmax(0,1fr))"><li class="tile">Systems<br/>Thinking</li><li class="tile">People<br/>Management</li></ul></div>
+<div class="ds-cell"><small>Card</small><article class="ncard"><p class="ncard__tag"><a href="index.html">Company ↗</a></p><h3 class="ncard__t">Role title</h3><p class="ncard__m"><span class="meta__d">2024 – 2026</span><span class="meta__l">City, State</span></p><p class="ncard__lead">One sentence on what the role was about.</p></article></div>
+<div class="ds-cell"><small>Testimonial author</small><figcaption class="quote__author"><span aria-hidden="true" class="av">AN</span><span class="who"><b>Full name</b><small>Role @ Company</small></span></figcaption></div>
+<div class="ds-cell ds-cell--wide"><small>List row · for sections with text only</small><ul class="lrows"><li class="lrow"><details><summary><span class="lrow__t">Title</span><span class="lrow__tag">Type · <a href="index.html">Org ↗</a></span><span class="lrow__m"><span class="meta__d">2022</span><span class="meta__l">City, State</span></span><span aria-hidden="true" class="lrow__ic"></span></summary><div class="lrow__b"><p>Opens in place, no overlay.</p></div></details></li></ul></div>
+</div>
+</section>
+
+</div>
+</main>
+
+<footer class="footer">
+<div class="shell footer__inner">
+<p>© <span class="footer__y">2026</span> Amanda Noronha. All rights reserved.</p>
+<p class="footer__links"><a href="design-system.html">Design system</a>
+<a href="index.html">Home</a>
+<a href="https://www.linkedin.com/in/amanda-noronha/" rel="noopener" target="_blank">LinkedIn ↗</a>
+</p>
+</div>
+</footer>
+<script src="assets/js/main.js?v=96184e2c"></script>
+</body>
+</html>
