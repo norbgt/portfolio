@@ -241,3 +241,7 @@
   .lrow summary { grid-template-columns: minmax(0, 1fr) 15rem 11.5rem 24px; gap: .25rem 1rem; }
   .lrow__tag, .lrow__m { font-size: .8125rem; }
 }
+
+/* CV para baixar no contato (28/11) */
+.btn[download]::after { content: "↓"; }
+.btn[download]:hover::after, .btn[download]:focus-visible::after { transform: translateY(2px); }
